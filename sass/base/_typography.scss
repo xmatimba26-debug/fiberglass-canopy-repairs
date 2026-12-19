@@ -1,0 +1,102 @@
+body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: $default-font-size;
+  line-height: 1.7;
+  color: $color-grey-dark;
+  padding: 3rem;
+  box-sizing: border-box;
+  background-color: red($color: #000000);
+}
+//
+
+.heading__primary {
+  color: $color-white;
+  text-transform: uppercase;
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  display: inline-block;
+  text-align: center;
+  backface-visibility: hidden;
+  padding: 0 2rem;
+
+  &-h1 {
+    display: block;
+    font-size: 5.2rem;
+    font-weight: 400;
+    letter-spacing: 3.5rem;
+    animation: fromLeftToRight 1s ease-out;
+  }
+
+  &-sub {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1.7rem;
+    animation: fromRihtToLeft 1s ease-out;
+  }
+}
+
+.header-div-btns {
+  position: relative;
+}
+//
+.heading-secondary {
+  font-size: 3rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  display: inline-block;
+  background-image: linear-gradient(
+    to right,
+    $primary-color-light,
+    $primary-color-Dark
+  );
+  -webkit-background-clip: text;
+  color: transparent;
+  letter-spacing: 2px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    transform: skewY(2deg) skewX(15deg) scale(1.05);
+    text-shadow: 0.5rem 1rem 2rem rgba($black-color, 0.2);
+  }
+}
+
+.heading-tertiary {
+  font-size: $default-font-size;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.paragraph {
+  font-size: $default-font-size;
+  &:not(:last-child) {
+    margin-bottom: 3rem;
+  }
+}
+
+.btn-text {
+  &:link,
+  &:visited {
+    font-size: $default-font-size;
+    color: $primary-color;
+    display: inline-block;
+    text-decoration: none;
+    border-bottom: 1px solid $primary-color;
+    padding: 0.3rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  &:hover {
+    background-color: $primary-color;
+    color: $color-white;
+    box-shadow: 0 1rem 2rem rgba($black-color, 0.15);
+    transform: translateY(-2px);
+  }
+  &:active {
+    box-shadow: 0 0.5rem 1rem rgba($black-color, 0.15);
+    transform: translateY(0);
+  }
+}

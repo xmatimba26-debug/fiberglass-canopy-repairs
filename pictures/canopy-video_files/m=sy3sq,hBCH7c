@@ -1,0 +1,16 @@
+loaded_h_0((function(_){var window=this;
+_.Cki=function(a){if(a)return _.Bki(a)?.content.cloneNode(!0)};
+_.w("hBCH7c");
+var Fki,Dki;
+_.Eki=class extends _.Jr{static Sa(){return{service:{Sb:_.sv}}}constructor(a){super();this.Sb=a.service.Sb}getInstance(a){return new Dki(a,this.Sb)}ZB(a){a=(0,_.Qii)(a);return new Dki({voa:{Kea:_.Oa(_.Gj(a,1).ka(),4),iia:_.v(a,2),Lea:_.v(a,3)},urlParams:_.vl(a,4),A3:_.v(a,5),b_a:_.A(a,6),nO:_.A(a,7),G5a:_.A(a,8),qCc:_.A(a,9)},this.Sb)}async UBa(a){return new Dki({voa:{Kea:_.Bf(a,"asyncFc")??"",iia:_.Bf(a,"asyncOns")??"",Lea:_.Bf(a,"asyncFcv")??""},A3:_.Bf(a,"previewId")??"",b_a:_.Cf(a,"aa"),nO:_.Cf(a,
+"es"),G5a:_.Cf(a,"svNc")},this.Sb)}};Fki=function(a,b,c){c({dispatch:()=>{_.wq(_.uq(a.ff.Ae(),a.bSa.oz),new _.pi(_.LC(b),3)).log(!0)}})};
+Dki=class{constructor(a,b){this.ff=b;this.bZ=!1;this.loadingState=this.Tn=null;this.urlParams=a.urlParams;this.A3=a.A3;this.b_a=a.b_a;this.nO=a.nO;if((b=a.container)==null){b=a.voa;let e=document.createElement("div");_.Af(e,"asyncFc",b.Kea);_.Af(e,"asyncOns",b.iia);_.Af(e,"asyncFcv",b.Lea);b=e}var {ved:c,oz:d}=_.$Q(233506);b.dataset.ved=c;this.bSa={element:b,ved:c,oz:d};this.G5a=a.G5a??!1;this.qCc=a.qCc??!1}getType(){return 1}oE({ll:a,Du:b}){this.ll=a;this.preview=document.createElement("div");this.nO?
+(this.Tn=_.zki(a,b),this.ll.appendChild(this.Tn)):this.Tn=a;this.Tn.appendChild(this.preview);var c=_.Cki(this.A3);this.bZ=!!c;if(c)this.preview.appendChild(c);else{let {n8:f,hT:g}=_.zji(this.Tn??a);this.preview.appendChild(f);b(g)}var {n8:d,hT:e}=_.Lji(this.Tn);this.loadingState=d;this.Tn.appendChild(d);b(e);Fki(this,this.Tn,b);(0,_.Dh.dirty)();return{status:this.bZ?2:0}}async fetch(){var a=(0,_.wg)(),b=a();a=a(1);try{let c=this.G5a?new _.My(_.Fii(this.Lga().serialize(),Math.random().toString()),
+{priority:"x"}):new _.My(_.Fii(this.Lga().serialize()));this.Jwa=a(await b(_.wuc(this.bSa.element,{urlParams:this.urlParams,Xu:c})))}finally{b()}}async render(){var a=(0,_.wg)(),b=a();a=a(1);try{if(!this.Tn)throw Error("hs");this.bSa.element.style.display="none";this.Tn.appendChild(this.bSa.element);a(await b(this.Jwa.render()));this.loadingState?.remove();if(this.bSa.element.childElementCount>0&&(a=!1,this.b_a&&this.bZ||(this.preview?.remove(),a=!0),this.bSa.element.style.display="",a&&!this.Tn.contains(document.activeElement))){let c=
+_.vy(this.Tn,d=>!d.hasAttribute("data-os-fs"));c&&_.Rzc(c)}}finally{b()}}serialize(){return(0,_.Rii)(this.Lga())}Lga(){return _.Nii(_.Mii(_.Lii(_.Kii(_.Jii(_.Iii(_.Hii(_.Gii(new _.Oii,_.Bf(this.bSa.element,"asyncFc")),_.Bf(this.bSa.element,"asyncOns")),_.Bf(this.bSa.element,"asyncFcv")),this.urlParams),this.A3),this.b_a),this.nO),this.G5a)}mj(a){this.urlParams=new Map(Object.entries(a));if(this.ll){a=this.ll;var b={content:this.serialize()};_.vh(a,"KpPeYd",b)}}l2a(){return{raa:this.qCc}}};
+_.Eg(_.Sii,_.Eki);
+
+
+_.x();
+}));
+// Google Inc.

@@ -1,0 +1,157 @@
+.header {
+  height: 105dvh;
+  background-image:
+    linear-gradient(
+      to right bottom,
+      rgba($color-seconadary-Dark, 0.3),
+      rgba($color-seconadary-light, 0.9)
+    ),
+    url(../pictures/isuzu.jpg);
+  background-size: cover;
+  background-position: top;
+  /* note this new feature of css of cutting the picture */
+  clip-path: polygon(0 0, 100% 0, 100% 85vh, 0 100%);
+  position: relative;
+
+  &__logo--box {
+    position: absolute;
+    top: 4rem;
+    left: 4rem;
+  }
+
+  &__logo {
+    height: 7.2rem;
+  }
+
+  &__trust {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 4.8rem;
+
+    & span {
+      color: $primary-color-Dark;
+      font-weight: 500;
+    }
+  }
+}
+///////
+
+// SMALL DESKTOP / LAPTOP
+@media only screen and (max-width: 1200px) {
+  .header {
+    height: 100vh;
+    background-position: center;
+
+    clip-path: polygon(0 0, 100% 0, 100% 90vh, 0 100%);
+  }
+
+  .heading__primary {
+    padding: 0 4rem;
+  }
+}
+
+// TABLETS
+@media only screen and (max-width: 900px) {
+  .header {
+    height: 90vh;
+    min-height: 65rem;
+    background-position: 60% center;
+
+    clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+  }
+
+  .heading__primary {
+    padding: 0 3rem;
+  }
+
+  .heading__primary-h1 {
+    font-size: 5rem;
+  }
+
+  .heading__primary-sub {
+    font-size: 1.7rem;
+  }
+}
+//moblie
+@media only screen and (max-width: 600px) {
+  .header {
+    height: 85vh;
+    min-height: 60rem;
+    background-position: 65% center;
+    clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
+  }
+
+  .header-div {
+    width: 100%;
+    padding: 0 2rem;
+  }
+
+  .heading__primary {
+    width: 80%;
+    padding: 0;
+  }
+
+  .heading__primary-h1 {
+    font-size: 3.2rem;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+    letter-spacing: 1rem;
+  }
+
+  .heading__primary-sub {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    max-width: 100%;
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 0.5rem;
+  }
+  //
+  .navbar {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+
+    &__container {
+      width: 100%;
+      min-width: 0;
+      gap: 1rem;
+    }
+
+    &__logo {
+      min-width: 0;
+
+      img {
+        width: 9rem;
+        max-width: 100%;
+      }
+    }
+
+    &__toggle {
+      flex-shrink: 0;
+    }
+
+    &__list {
+      width: 100%;
+      left: 0;
+      right: 0;
+    }
+  }
+}
+
+@media only screen and (max-width: 400px) {
+  .heading__primary-h1 {
+    font-size: 2.8rem;
+  }
+
+  .heading__primary-sub {
+    font-size: 1.4rem;
+  }
+
+  .heading__primary .btn {
+    display: block;
+    width: fit-content;
+    margin: 1.5rem auto;
+  }
+}

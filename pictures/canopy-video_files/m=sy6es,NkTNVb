@@ -1,0 +1,8 @@
+loaded_h_0((function(_){var window=this;
+_.fUs=_.y("NkTNVb",[_.I6a]);
+_.w("NkTNVb");
+var RRD=class extends _.gt{static Sa(){return{service:{Pi:_.t5d}}}constructor(a){super(a.Na);this.Pi=a.service.Pi}async xd(a){var b=(0,_.wg)(),c=b();b=b(1);try{let d=_.pwa(a)+_.rp;_.Cpi(d);a.event.preventDefault();b(await c(this.Pi.showViewerLite({entrypoint:this.getRoot().el(),wz:_.ypi(this.getData("ictx")),contentPluginType:1,laa:(0,_.Rii)(this.ka()),nS:_.w6d(new _.B6d,this.getData("cbs").Ki(_.v6d)),viewerType:this.getData("vt").Ki(_.MSb),AEb:this.getRoot().el().hasAttribute("data-ssid")})))}finally{c()}}ka(){var a=
+this.getRoot().el();a=_.isc(a);if(!a)throw Error("KE");a=_.Nii(_.Mii(_.Lii(_.Kii(_.Jii(_.Iii(_.Hii(_.Gii(new _.Oii,a.Kea),a.iia),a.Lea),_.zpi(this.getData("fcUp"))),this.getData("previewId").Ab("")),this.getData("aa").Nb()),this.getData("es").Nb()),this.getData("svNc").Nb());var b=this.getData("doa").Nb();return _.ui(a,9,b)}};RRD.prototype.$wa$xQYefd=function(){return this.ka};RRD.prototype.$wa$h5M12e=function(){return this.xd};_.jt(_.fUs,RRD);
+_.x();
+}));
+// Google Inc.

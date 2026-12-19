@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2c400" />
+
+    <link rel="manifest" href="manifest.json" />
+
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <title>FIBERGLASS CANOPY REPAIRS & ACCESSORIES PTY LTD</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="shortcut icon"
+      type="image/png"
+      href="pictures/Fiberglass_Canopy_Repairs_Website_Logo.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script type="module" defer src="script.js"></script>
+    <!-- <script type="module" src="js/script.js"></script> -->
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="#home" class="navbar__logo">
+          <img
+            src="pictures/Fiberglass_Canopy_Repairs_Website_Logo.png"
+            alt="Fiberglass Repairs Logo"
+            class="navbar__logo-img"
+          />
+        </a>
+
+        <button
+          class="navbar__toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="navbar__list">
+          <li><a href="#home" class="navbar__link active">Home</a></li>
+          <li><a href="#trust" class="navbar__link">Why Trust Us</a></li>
+          <li><a href="#services" class="navbar__link">Services</a></li>
+          <li><a href="#why-us" class="navbar__link">Why Choose Us</a></li>
+          <li><a href="#about" class="navbar__link">About Us</a></li>
+          <li><a href="#gallery" class="navbar__link">Our Work</a></li>
+          <li><a href="#testimonials" class="navbar__link">Testimonials</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="header" id="home">
+      <div class="header-div">
+        <!-- <div class="header__logo--box">
+          <img src="pictures/logo.png" alt="logo" class="header__logo" />
+        </div> -->
+
+        <div class="heading__primary">
+          <h1 class="heading__primary-h1">Don't replace it. Repair it.</h1>
+          <p class="heading__primary-sub">
+            We repair broken fiberglass canopies and bring them back to their
+            original shape.
+          </p>
+          <a href="#contact" class="btn btn--Darkyellow">Get a free quote</a>
+          <a href="#services" class="btn btn-text">See what we fix</a>
+          <button id="installAppBtn" class="install-app-btn" hidden>
+            <ion-icon name="download-outline"></ion-icon>
+            Install App
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- section -->
+    <section class="trust" id="trust">
+      <div class="trust__container">
+        <div class="header__trust">
+          <p>
+            <span>Quality</span> fiberglass and canopy repairs with attention to
+            detail and professional workmanship.
+          </p>
+        </div>
+        <div class="trust__content">
+          <span class="subheading">
+            WHY TRUST FIBERGLASS CANOPY REPAIRS & ACCESSORIES PTY LTD
+          </span>
+
+          <h2>
+            Quality Repairs.
+            <span>Reliable Workmanship.</span>
+          </h2>
+
+          <p>
+            We are committed to providing quality fiberglass and canopy repairs,
+            with attention to detail and a focus on restoring your vehicle's
+            appearance and functionality.
+          </p>
+        </div>
+
+        <div class="trust__features">
+          <div class="trust__item">
+            <span>01</span>
+            <h3>Quality Work</h3>
+            <p>Careful workmanship and attention to every repair.</p>
+            <img
+              src="pictures/pexels-harold-granados-115813190-10118423-compressed.jpg"
+              data-src="pictures/pexels-harold-granados-115813190-10118423.jpg"
+              alt="Quality work picture"
+              class="trust__item--image blur"
+            />
+          </div>
+
+          <div class="trust__item">
+            <span>02</span>
+            <h3>Reliable Service</h3>
+            <p>Professional communication and dependable service.</p>
+            <img
+              src="pictures/pexels-mohammad-hammad-2148098658-30250199-compressed.jpg"
+              data-src="pictures/pexels-mohammad-hammad-2148098658-30250199.jpg"
+              alt="Quality work picture"
+              class="trust__item--image blur"
+            />
+          </div>
+
+          <div class="trust__item">
+            <span>03</span>
+            <h3>Expert Attention</h3>
+            <p>Focused solutions for fiberglass and canopy damage.</p>
+            <img
+              src="pictures/pexels-dextarstudio-14542677-compressed.jpg"
+              data-src="pictures/pexels-dextarstudio-14542677.jpg"
+              alt="Quality work picture"
+              class="trust__item--image blur"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services__container">
+        <div class="services__header">
+          <span class="services__eyebrow">WHAT WE DO</span>
+          <h2>OUR <span>SERVICES</span></h2>
+          <p>
+            Professional fiberglass repairs, canopy restoration and automotive
+            accessories.
+          </p>
+        </div>
+
+        <!-- Service 01 -->
+        <div class="services__item">
+          <div class="services__image">
+            <img
+              src="pictures/1_Sanding_Canopy-compressed.jpg"
+              data-src="pictures/1_Sanding_Canopy.png"
+              alt="Fiberglass canopy repair"
+              class="blur"
+            />
+            <span class="services__number">01</span>
+          </div>
+
+          <div class="services__content">
+            <span class="services__tag">REPAIR & RESTORATION</span>
+            <h3>FIBERGLASS REPAIRS</h3>
+            <p>
+              Don't replace it, repair it! We repair broken and damaged
+              fiberglass canopies, restoring them as closely as possible to
+              their original shape.
+            </p>
+            <p>
+              We also repair caravans, boats, truck bumpers and other fiberglass
+              items.
+            </p>
+            <a href="#contact" class="services__link">
+              GET A QUOTE <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 02 -->
+        <div class="services__item services__item--reverse">
+          <div class="services__image">
+            <img
+              src="pictures/2_Spray_Painting-compressed.jpg"
+              data-src="pictures/2_Spray_Painting.png"
+              alt="Canopy spray painting"
+              class="blur"
+            />
+            <span class="services__number">02</span>
+          </div>
+
+          <div class="services__content">
+            <span class="services__tag">PERFECT FINISH</span>
+            <h3>COLOUR MATCHING & SPRAY PAINTING</h3>
+            <p>
+              We provide professional colour-matching spray painting for
+              fiberglass canopies, helping restore their original appearance
+              with a quality finish.
+            </p>
+            <a href="#contact" class="services__link">
+              GET A QUOTE <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 03 -->
+        <div class="services__item">
+          <div class="services__image">
+            <img
+              src="pictures/4_Finished_Bakkie-compressed.jpg"
+              data-src="pictures/4_Finished_Bakkie.png"
+              alt="Canopy accessories"
+              class="blur"
+            />
+            <span class="services__number">03</span>
+          </div>
+
+          <div class="services__content">
+            <span class="services__tag">QUALITY PARTS</span>
+            <h3>CANOPY ACCESSORIES</h3>
+            <p>
+              We sell a range of canopy accessories and replacement components
+              to keep your canopy functional and looking its best.
+            </p>
+
+            <ul class="services__list">
+              <li>Locks</li>
+              <li>Glass</li>
+              <li>Rubber seals</li>
+              <li>Hinges</li>
+              <li>Canopy shocks</li>
+            </ul>
+
+            <a href="#contact" class="services__link">
+              ENQUIRE NOW <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 04 -->
+        <div class="services__item services__item--reverse">
+          <div class="services__image">
+            <img
+              src="pictures/3_Canopy_Parts-compressed.jpg"
+              data-src="pictures/3_Canopy_Parts.png"
+              alt="Bakkie accessories installation"
+              class="blur"
+            />
+            <span class="services__number">04</span>
+          </div>
+
+          <div class="services__content">
+            <span class="services__tag">SUPPLY & FIT</span>
+            <h3>BAKKIE ACCESSORIES</h3>
+            <p>
+              Upgrade your vehicle with our range of bakkie accessories. We
+              supply and fit accessories designed for functionality, safety and
+              convenience.
+            </p>
+
+            <ul class="services__list">
+              <li>Nudge bars</li>
+              <li>Towbars</li>
+              <li>Side steps</li>
+              <li>Alarm systems</li>
+              <li>Central locking</li>
+              <li>Parking distance control sensors</li>
+            </ul>
+
+            <a href="#contact" class="services__link">
+              ENQUIRE NOW <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- WHY CHOOSE US -->
+    <section class="why-us" id="why-us">
+      <div class="why-us__container">
+        <div class="why-us__header">
+          <span class="section-tag">WHY CHOOSE US</span>
+          <h2>Why Customers Choose Us</h2>
+          <p>
+            We are committed to quality repairs, reliable service and affordable
+            solutions for your vehicle.
+          </p>
+        </div>
+
+        <div class="why-us__grid">
+          <article class="why-us__card">
+            <span class="why-us__number"
+              ><ion-icon name="ribbon-outline" class="why-us__icon"></ion-icon
+            ></span>
+            <h3>Quality Workmanship</h3>
+            <p>
+              We pay attention to detail to deliver quality repairs and
+              professional finishes.
+            </p>
+          </article>
+
+          <article class="why-us__card">
+            <span class="why-us__number"
+              ><ion-icon name="wallet-outline" class="why-us__icon"></ion-icon
+            ></span>
+            <h3>Save on Costs</h3>
+            <p>
+              Don't replace your damaged canopy. Let us repair it and help you
+              save money.
+            </p>
+          </article>
+
+          <article class="why-us__card">
+            <span class="why-us__number"
+              ><ion-icon
+                name="shield-half-outline"
+                class="why-us__icon"
+              ></ion-icon
+            ></span>
+            <h3>Reliable Service</h3>
+            <p>
+              We focus on dependable service and making sure our customers are
+              satisfied.
+            </p>
+          </article>
+
+          <article class="why-us__card">
+            <span class="why-us__number"
+              ><ion-icon name="grid-outline" class="why-us__icon"></ion-icon
+            ></span>
+            <h3>Wide Range of Products</h3>
+            <p>We supply and fit a variety of canopy and bakkie accessories.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about" id="about">
+      <div class="about__container">
+        <div class="about__image">
+          <img
+            src="pictures/car-at-workshop-compressed.jpg"
+            data-src="pictures/car-at-workshop.jpg"
+            class="about__picture blur"
+            alt="car at workshop"
+          />
+        </div>
+
+        <div class="about__content">
+          <span class="section-tag">ABOUT OUR COMPANY</span>
+          <h2>Committed to Quality Repairs and Service</h2>
+
+          <p>
+            Fiberglass Canopy Repairs & Accessories specialises in professional
+            fiberglass repairs, canopy restoration and colour-matching spray
+            painting.
+          </p>
+
+          <p>
+            From bakkie canopies and caravans to boats and truck bumpers, we
+            provide repair solutions that help customers avoid unnecessary
+            replacement costs.
+          </p>
+
+          <p>
+            We also supply and fit a wide range of canopy and bakkie
+            accessories, giving our customers convenient solutions for their
+            vehicles.
+          </p>
+
+          <a href="#contact" class="btn btn--Darkyellow">Talk to Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR WORK / GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__container">
+        <div class="gallery__header">
+          <span class="section-tag">OUR WORK</span>
+          <h2>See the Quality of Our Work</h2>
+          <p>
+            Take a look at some of the fiberglass repairs and automotive work we
+            do.
+          </p>
+        </div>
+
+        <div class="gallery__grid">
+          <div class="gallery__item">
+            <img
+              src="pictures/conopy-3-compressed.jpg"
+              data-src="pictures/conopy-3.jpg"
+              alt="Fiberglass canopy repair"
+              class="blur"
+            />
+          </div>
+
+          <div class="gallery__item">
+            <img
+              src="pictures/bakkie-sprayed-compressed.jpg"
+              data-src="pictures/bakkie-sprayed.jpg"
+              alt="Canopy spray painting"
+              class="blur"
+            />
+          </div>
+
+          <div class="gallery__item">
+            <img
+              src="pictures/bakkie-4-compressed.jpg"
+              data-src="pictures/bakkie-4.jpg"
+              alt="Fiberglass restoration"
+              class="blur"
+            />
+          </div>
+
+          <div class="gallery__item">
+            <img
+              src="pictures/conopy-5-compressed.jpg"
+              data-src="pictures/conopy-5.jpg"
+              alt="Bakkie accessories installation"
+              class="blur"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--  -->
+
+    <!-- TESTIMONIALS -->
+
+    <section class="section-stories" id="testimonials">
+      <div class="u-centra-text u-margin-bottom-big">
+        <h2 class="heading-secondary">We make people genuinely happy</h2>
+      </div>
+      <!--  -->
+      <div class="row">
+        <div class="story">
+          <figure class="story__shape">
+            <img
+              src="pictures/vince-fleming-j3lf-Jn6deo-unsplash-compressed.jpg"
+              data-src="pictures/vince-fleming-j3lf-Jn6deo-unsplash.jpg"
+              alt="person on a tour"
+              class="story__image blur"
+            />
+            <figcaption class="story__caption">Pieter van der Merwe</figcaption>
+          </figure>
+          <div class="story__text">
+            <h3 class="heading-tertiary u-margin-bottom-small">
+              Professional service and quality work
+            </h3>
+            <p>
+              I received excellent service from start to finish. They repaired
+              my canopy and matched the paint colour perfectly. The attention to
+              detail was impressive, and they saved me a lot of money compared
+              to buying a new canopy.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="story">
+          <figure class="story__shape">
+            <img
+              src="pictures/charles-etoroma-95UF6LXe-Lo-unsplash-compressed.jpg"
+              data-src="pictures/charles-etoroma-95UF6LXe-Lo-unsplash.jpg"
+              alt="person on a tour"
+              class="story__image blur"
+            />
+            <figcaption class="story__caption">Thabo Mokoena</figcaption>
+          </figure>
+          <div class="story__text">
+            <h3 class="heading-tertiary u-margin-bottom-small">
+              Excellent fiberglass repair service
+            </h3>
+            <p>
+              I had a damaged bakkie canopy and thought I would need to replace
+              it. These guys did an amazing job repairing it and restoring its
+              original shape. The workmanship was excellent, and I am very happy
+              with the results!
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="story">
+          <figure class="story__shape">
+            <img
+              src="pictures/linkedin-sales-solutions-pAtA8xe_iVM-unsplash-compressed.jpg"
+              data-src="pictures/linkedin-sales-solutions-pAtA8xe_iVM-unsplash.jpg"
+              alt="person on a tour"
+              class="story__image blur"
+            />
+            <figcaption class="story__caption">Johan Botha</figcaption>
+          </figure>
+          <div class="story__text">
+            <h3 class="heading-tertiary u-margin-bottom-small">
+              Reliable service I can recommend
+            </h3>
+            <p>
+              I am very impressed with the quality of their work. They repaired
+              my fiberglass damage professionally and made sure everything was
+              finished neatly. Friendly service, great workmanship and excellent
+              results!
+            </p>
+          </div>
+        </div>
+      </div>
+      <!--  -->
+      <div class="u-centra-text u-margin-top-big">
+        <a href="#" class="btn btn-text">Read all Stories &rarr;</a>
+      </div>
+      <!--  -->
+    </section>
+
+    <!-- CONTACT US -->
+    <section class="contact" id="contact">
+      <div class="contact__container">
+        <div class="contact__content">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2>Need a Fiberglass Repair?</h2>
+
+          <p>
+            Don't replace it, repair it! Contact us today for enquiries about
+            fiberglass repairs, spray painting and vehicle accessories.
+          </p>
+
+          <div class="contact__details">
+            <div class="contact__info">
+              <div class="contact__item">
+                <h3 class="centra--align">
+                  <span class="paragraph-inlineblock"> Our Location </span>
+                  <ion-icon
+                    name="navigate-circle-outline"
+                    class="contact__icon"
+                  ></ion-icon>
+                </h3>
+
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=27+Victoria+Street+Germiston+South+Africa"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  27 Victoria Street, Germiston
+                </a>
+
+                <div class="contact__map">
+                  <iframe
+                    src="https://maps.google.com/maps?q=27%20Victoria%20Street%2C%20Germiston%2C%20South%20Africa&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="100"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Map showing our location in Germiston"
+                  ></iframe>
+                </div>
+              </div>
+
+              <div class="contact__item">
+                <h3 class="centra--align">
+                  <span class="paragraph-inlineblock"> Opening Hours </span>
+                  <ion-icon
+                    name="time-outline"
+                    class="contact__icon"
+                  ></ion-icon>
+                </h3>
+                <p>Monday – Saturday</p>
+                <p>08:30 – 17:00</p>
+                <p>Sunday: Closed</p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span>Phone</span>
+              <a href="tel:0634246105" class="centra--align">
+                <p class="paragraph-inlineblock">063 424 6105</p>
+                <ion-icon name="call-outline" class="contact__icon"></ion-icon
+              ></a>
+            </div>
+
+            <div class="contact__detail">
+              <span>Email</span>
+              <a href="mailto:canopyrepairs100@gmail.com" class="centra--align">
+                <p>canopyrepairs100@gmail.com</p>
+                <ion-icon name="mail-outline" class="contact__icon"></ion-icon
+              ></a>
+            </div>
+          </div>
+
+          <a
+            href="https://wa.me/27634246105"
+            class="btn btn--Darkyellow centra--align"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <p class="paragraph-inlineblock">Contact Us on WhatsApp</p>
+            <ion-icon
+              name="logo-whatsapp"
+              class="contact__icon-whatsapp"
+            ></ion-icon>
+          </a>
+        </div>
+
+        <div class="contact__image">
+          <img
+            src="pictures/conopy-3a-compressed.jpg"
+            data-src="pictures/conopy-3a.jpg"
+            alt="Professional fiberglass repair workshop"
+            class="blur"
+          />
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__brand">
+          <h2>FIBERGLASS <span>REPAIRS</span></h2>
+          <p>
+            Professional fiberglass repairs, canopy accessories and bakkie
+            accessories.
+          </p>
+        </div>
+
+        <div class="footer__links">
+          <h3>Quick Links</h3>
+          <a href="#home">Home</a>
+          <a href="#services">Our Services</a>
+          <a href="#about">About Us</a>
+          <a href="#gallery">Our Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer__contact">
+          <h3>Contact Details</h3>
+          <p>063 424 6105</p>
+          <p>canopyrepairs100@gmail.com</p>
+          <p>27 Victoria Street, Germiston</p>
+          <p>Monday – Saturday: 08:30 – 17:00</p>
+          <p>
+            <ion-icon name="logo-whatsapp" class="footer__icon"></ion-icon
+            ><ion-icon name="logo-facebook" class="footer__icon"></ion-icon>
+            <ion-icon name="logo-instagram" class="footer__icon"></ion-icon>
+            <ion-icon name="logo-tiktok" class="footer__icon"></ion-icon>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>
+          &copy; 2026 XGOLD-TECH,Fiberglass Canopy Repairs & Accessories Pty
+          Ltd. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <div class="update-notification" id="updateNotification" hidden>
+      <div>
+        <h3>Website update available!</h3>
+        <p>A new version of our website is ready.</p>
+      </div>
+
+      <button id="updateBtn">Update now</button>
+    </div>
+  </body>
+</html>
