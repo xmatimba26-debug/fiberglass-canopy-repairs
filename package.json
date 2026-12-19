@@ -2,7 +2,6 @@
   "name": "starter",
   "version": "1.0.0",
   "description": "outing",
-  "main": "index.js",
   "scripts": {
     "compile:sass": "sass sass/main.scss css/style.css -w",
     "start": "parcel index.html",
@@ -15,13 +14,21 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@parcel/packager-raw-url": "^2.16.4",
     "@parcel/service-worker": "^2.16.4",
+    "@parcel/transformer-webmanifest": "^2.16.4",
     "eslint": "^10.17.0",
     "parcel": "^2.16.4",
     "prettier": "^3.10.3",
     "sass": "^1.109.0"
   },
-  "dependencies": {
-    "live-server": "^1.2.2"
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.31": true,
+    "lmdb@2.8.5": true,
+    "msgpackr-extract@3.0.7": true
   }
 }
