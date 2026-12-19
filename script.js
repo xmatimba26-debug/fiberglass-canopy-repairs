@@ -144,6 +144,75 @@ sections.forEach(section => {
 //   observepics.observe(image);
 // });
 
+const originalImages = {
+  'pexels-harold-granados-115813190-10118423.jpg': new URL(
+    './pictures/pexels-harold-granados-115813190-10118423.jpg',
+    import.meta.url,
+  ).href,
+
+  'pexels-mohammad-hammad-2148098658-30250199.jpg': new URL(
+    './pictures/pexels-mohammad-hammad-2148098658-30250199.jpg',
+    import.meta.url,
+  ).href,
+
+  'pexels-dextarstudio-14542677.jpg': new URL(
+    './pictures/pexels-dextarstudio-14542677.jpg',
+    import.meta.url,
+  ).href,
+
+  '1_Sanding_Canopy.png': new URL(
+    './pictures/1_Sanding_Canopy.png',
+    import.meta.url,
+  ).href,
+
+  '2_Spray_Painting.png': new URL(
+    './pictures/2_Spray_Painting.png',
+    import.meta.url,
+  ).href,
+
+  '4_Finished_Bakkie.png': new URL(
+    './pictures/4_Finished_Bakkie.png',
+    import.meta.url,
+  ).href,
+
+  '3_Canopy_Parts.png': new URL(
+    './pictures/3_Canopy_Parts.png',
+    import.meta.url,
+  ).href,
+
+  'car-at-workshop.jpg': new URL(
+    './pictures/car-at-workshop.jpg',
+    import.meta.url,
+  ).href,
+
+  'conopy-3.jpg': new URL('./pictures/conopy-3.jpg', import.meta.url).href,
+
+  'bakkie-sprayed.jpg': new URL(
+    './pictures/bakkie-sprayed.jpg',
+    import.meta.url,
+  ).href,
+
+  'bakkie-4.jpg': new URL('./pictures/bakkie-4.jpg', import.meta.url).href,
+
+  'conopy-5.jpg': new URL('./pictures/conopy-5.jpg', import.meta.url).href,
+
+  'vince-fleming-j3lf-Jn6deo-unsplash.jpg': new URL(
+    './pictures/vince-fleming-j3lf-Jn6deo-unsplash.jpg',
+    import.meta.url,
+  ).href,
+
+  'charles-etoroma-95UF6LXe-Lo-unsplash.jpg': new URL(
+    './pictures/charles-etoroma-95UF6LXe-Lo-unsplash.jpg',
+    import.meta.url,
+  ).href,
+
+  'linkedin-sales-solutions-pAtA8xe_iVM-unsplash.jpg': new URL(
+    './pictures/linkedin-sales-solutions-pAtA8xe_iVM-unsplash.jpg',
+    import.meta.url,
+  ).href,
+
+  'conopy-3a.jpg': new URL('./pictures/conopy-3a.jpg', import.meta.url).href,
+};
 // LAZY IMAGE LOADING
 const lowResPis = document.querySelectorAll('img[data-src]');
 
@@ -152,13 +221,30 @@ const lazypics = function (entries, observer) {
     if (!entry.isIntersecting) return;
 
     const image = entry.target;
+    const imageName = image.dataset.src.split('/').pop();
+    const imageUrl = originalImages[imageName];
 
-    image.addEventListener('load', () => {
+    if (!imageUrl) {
+      console.error('Image not found in map, keeping placeholder:', imageName);
       image.classList.remove('blur');
+      observer.unobserve(image);
+      return;
+    }
+
+    image.addEventListener('load', () => image.classList.remove('blur'), {
+      once: true,
     });
 
-    image.src = image.dataset.src;
+    image.addEventListener(
+      'error',
+      () => {
+        console.error('Failed to load image:', imageUrl);
+        image.classList.remove('blur');
+      },
+      { once: true },
+    );
 
+    image.src = imageUrl;
     observer.unobserve(image);
   });
 };
@@ -169,24 +255,47 @@ const observepics = new IntersectionObserver(lazypics, {
   rootMargin: '200px',
 });
 
-lowResPis.forEach(image => {
-  observepics.observe(image);
-});
+lowResPis.forEach(image => observepics.observe(image));
+//////////
+// LAZY IMAGE LOADING
+// const lowResPis = document.querySelectorAll('img[data-src]');
 
-////////
-// REGISTER SERVICE WORKER
-// if ('serviceWorker' in navigator) {
-//   window.addEventListener('load', () => {
-//     navigator.serviceWorker
-//       .register('./sw.js')
-//       .then(registration => {
-//         console.log('Service Worker registered:', registration.scope);
-//       })
-//       .catch(error => {
-//         console.error('Service Worker registration failed:', error);
-//       });
+// const lazypics = function (entries, observer) {
+//   entries.forEach(entry => {
+//     if (!entry.isIntersecting) return;
+
+//     const image = entry.target;
+
+//     const imageName = image.dataset.src.split('/').pop();
+//     // const imageUrl = originalImages[imageName];
+
+//     const imageUrl = originalImages[imageName] || image.dataset.src;
+
+//     image.addEventListener('load', () => {
+//       image.classList.remove('blur');
+//     });
+
+//     image.addEventListener('error', () => {
+//       console.error('Failed to load image:', imageUrl);
+//     });
+
+//     image.src = imageUrl;
+
+//     observer.unobserve(image);
 //   });
-// }
+// };
+
+// const observepics = new IntersectionObserver(lazypics, {
+//   root: null,
+//   threshold: 0,
+//   rootMargin: '200px',
+// });
+
+// lowResPis.forEach(image => {
+//   observepics.observe(image);
+// });
+////////
+
 // SERVICE WORKER REGISTRATION AND UPDATES
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', async () => {
@@ -289,3 +398,5 @@ window.addEventListener('appinstalled', () => {
     installBtn.hidden = true;
   }
 });
+
+console.log('love');
