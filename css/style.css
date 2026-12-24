@@ -48,7 +48,7 @@ html {
 }
 
 body {
-  font-family: "Inter", sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 1.6rem;
   line-height: 1.7;
@@ -118,7 +118,8 @@ body {
   margin-bottom: 3rem;
 }
 
-.btn-text:link, .btn-text:visited {
+.btn-text:link,
+.btn-text:visited {
   font-size: 1.6rem;
   color: #ffd400;
   display: inline-block;
@@ -192,7 +193,8 @@ body {
   object-fit: cover;
 }
 
-.btn:link, .btn:visited {
+.btn:link,
+.btn:visited {
   text-transform: uppercase;
   text-decoration: none;
   padding: 1.6rem 3.2rem;
@@ -229,7 +231,7 @@ body {
   background-color: #ffd400;
 }
 .btn::after {
-  content: "";
+  content: '';
   display: inline-block;
   height: 100%;
   width: 100%;
@@ -444,7 +446,13 @@ body {
 
 .header {
   height: 105dvh;
-  background-image: linear-gradient(to right bottom, rgba(41, 41, 41, 0.3), rgba(17, 17, 17, 0.9)), url(../pictures/isuzu.webp);
+  background-image:
+    linear-gradient(
+      to right bottom,
+      rgba(41, 41, 41, 0.3),
+      rgba(17, 17, 17, 0.9)
+    ),
+    url(../pictures/isuzu.webp);
   background-size: cover;
   background-position: top;
   /* note this new feature of css of cutting the picture */
@@ -598,7 +606,10 @@ img {
   z-index: 1000;
   padding: 1.5rem 5%;
   background-color: rgba(17, 17, 17, 0.6);
-  transition: background-color 0.3s ease, padding 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    padding 0.3s ease,
+    box-shadow 0.3s ease;
 }
 .navbar__container {
   max-width: 140rem;
@@ -638,7 +649,7 @@ img {
   transition: color 0.3s ease;
 }
 .navbar__link::after {
-  content: "";
+  content: '';
   position: absolute;
   bottom: 0;
   left: 0;
@@ -647,10 +658,12 @@ img {
   background-color: #f1c40f;
   transition: width 0.3s ease;
 }
-.navbar__link:hover, .navbar__link.active {
+.navbar__link:hover,
+.navbar__link.active {
   color: #f1c40f;
 }
-.navbar__link:hover::after, .navbar__link.active::after {
+.navbar__link:hover::after,
+.navbar__link.active::after {
   width: 100%;
 }
 .navbar__toggle {
@@ -700,7 +713,10 @@ img {
     visibility: hidden;
     pointer-events: none;
     transform: translateY(-1rem);
-    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease,
+      visibility 0.3s ease;
   }
   .navbar__list.open {
     opacity: 1;
@@ -722,7 +738,11 @@ img {
 }
 .trust {
   padding: 20rem 5%;
-  background: linear-gradient(to bottom, rgba(17, 17, 17, 0.4), rgba(41, 41, 41, 0.9));
+  background: linear-gradient(
+    to bottom,
+    rgba(17, 17, 17, 0.4),
+    rgba(41, 41, 41, 0.9)
+  );
   color: #fff;
   margin-top: -20vh;
 }
@@ -906,7 +926,7 @@ section.show {
   color: #444;
 }
 .services__list li::before {
-  content: "✓";
+  content: '✓';
   color: #d4a900;
   font-weight: 900;
   margin-right: 1rem;
@@ -1026,7 +1046,13 @@ section.show {
   background: #fff;
 }
 .about__image {
-  background-image: linear-gradient(to right bottom, rgba(17, 17, 17, 0.3), rgba(41, 41, 41, 0.7)), url("../pictures/car-at-workshop.jpg");
+  background-image:
+    linear-gradient(
+      to right bottom,
+      rgba(17, 17, 17, 0.3),
+      rgba(41, 41, 41, 0.7)
+    ),
+    url('../pictures/car-at-workshop.webp');
   background-size: cover;
   background-position: center;
   border-radius: 1rem;
@@ -1280,13 +1306,15 @@ section.show {
   line-height: 1.7;
   max-width: 35rem;
 }
-.footer__links h3, .footer__contact h3 {
+.footer__links h3,
+.footer__contact h3 {
   font-size: 1.8rem;
   margin-bottom: 2rem;
   color: #f2c400;
 }
 .footer__links a,
-.footer__links p, .footer__contact a,
+.footer__links p,
+.footer__contact a,
 .footer__contact p {
   display: block;
   color: #aaa;
@@ -1294,7 +1322,8 @@ section.show {
   margin-bottom: 1.3rem;
   text-decoration: none;
 }
-.footer__links a:hover, .footer__contact a:hover {
+.footer__links a:hover,
+.footer__contact a:hover {
   color: #f2c400;
 }
 .footer__bottom {
