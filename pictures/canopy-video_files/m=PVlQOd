@@ -1,6 +1,0 @@
-loaded_h_0((function(_){var window=this;
-_.w("PVlQOd");
-var Y4f=class extends _.Jr{constructor(){super();this.ka=null}Ha(){return this.Swa()}Ka(){return this.Swa()}Swa(){return this.ka}setActive(a){this.ka=a instanceof _.So?a.el():a}};_.Eg(_.u8a,Y4f);
-_.x();
-}));
-// Google Inc.
